@@ -1,0 +1,768 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/crossbow"
+    },
+    "entries": [
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/crossbow"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_crossbow"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_crossbow"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_crossbow"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_crossbow"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_crossbow"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_crossbow"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_crossbow"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_crossbow"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_crossbow"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_crossbow"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_crossbow"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_crossbow"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_crossbow"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_crossbow"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_crossbow"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_crossbow"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_crossbow"
+        }
+      },
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_crossbow_pulling_0"
+        }
+      },
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_crossbow_pulling_1"
+        }
+      },
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_crossbow_pulling_2"
+        }
+      },
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_crossbow_arrow"
+        }
+      },
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/crossbow_firework"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_crossbow_firework"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_crossbow_firework"
+        }
+      }
+    ]
+  }
+}

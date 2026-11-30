@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/blue_glazed_terracotta"
+    },
+    "entries": [
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "block/tin_ore"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/shield"
+    },
+    "entries": [
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/wood_shield"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_shield"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_shield"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_shield"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_shield"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_shield"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_shield"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_shield"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_shield"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_shield"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_shield"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_shield"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_shield"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_shield"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_shield"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_shield"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_shield"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_shield"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_shield"
+        }
+      },
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/wood_shield_blocking"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_shield_blocking"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_shield_blocking"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_shield_blocking"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_shield_blocking"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_shield_blocking"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_shield_blocking"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_shield_blocking"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_shield_blocking"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_shield_blocking"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_shield_blocking"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_shield_blocking"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_shield_blocking"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_shield_blocking"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_shield_blocking"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_shield_blocking"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_shield_blocking"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_shield_blocking"
+        }
+      }
+    ]
+  }
+}

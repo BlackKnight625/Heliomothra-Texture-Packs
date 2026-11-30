@@ -1,0 +1,516 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/bow"
+    },
+    "entries": [
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bow"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_bow"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_bow"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_bow"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_bow"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_bow"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_bow"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_bow"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_bow"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_bow"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_bow"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_bow"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_bow"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_bow"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_bow"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_bow"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_bow"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_bow"
+        }
+      },
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_bow_pulling_0"
+        }
+      },
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_bow_pulling_1"
+        }
+      },
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/tin_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/bronze_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 632,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/iron_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/prismarine_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/quartz_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 635,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/mithril_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 636,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 637,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/diamond_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 638,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/onyx_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 639,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/heliocolium_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 645,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/netherite_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 646,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/jade_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 647,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/ruby_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 648,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/soefium_bow_pulling_2"
+        }
+      },
+      {
+        "threshold": 649,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/amethyst_bow_pulling_2"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/gold_nugget"
+    },
+    "entries": [
+      {
+        "threshold": 625,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/platinum_coin"
+        }
+      },
+      {
+        "threshold": 626,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/gold_coin"
+        }
+      },
+      {
+        "threshold": 627,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/silver_coin"
+        }
+      },
+      {
+        "threshold": 628,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/copper_coin"
+        }
+      },
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "item/adamantium_coin"
+        }
+      }
+    ]
+  }
+}
