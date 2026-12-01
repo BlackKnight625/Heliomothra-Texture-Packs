@@ -452,15 +452,6 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/broken_elytra.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue032"
-      ]
-    },
-    {
-      "type": "bitmap",
       "file": "minecraft:item/brown_candle.png",
       "ascent": 8,
       "height": 9,
@@ -502,15 +493,6 @@
       "height": 9,
       "chars": [
         "\ue037"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/bundle_filled.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue038"
       ]
     },
     {
@@ -574,15 +556,6 @@
       "height": 9,
       "chars": [
         "\ue03f"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/chain.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue040"
       ]
     },
     {
@@ -2054,177 +2027,6 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/empty_armor_slot_boots.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0e4"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_armor_slot_chestplate.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0e5"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_armor_slot_helmet.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0e6"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_armor_slot_leggings.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0e7"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_armor_slot_shield.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0e8"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_amethyst_shard.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0e9"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_axe.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0ea"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_diamond.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0eb"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_emerald.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0ec"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_hoe.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0ed"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_ingot.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0ee"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_lapis_lazuli.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0ef"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_pickaxe.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0f0"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_quartz.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0f1"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_redstone_dust.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0f2"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_shovel.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0f3"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_smithing_template_armor_trim.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0f4"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_smithing_template_netherite_upgrade.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0f5"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/empty_slot_sword.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue0f6"
-      ]
-    },
-    {
-      "type": "bitmap",
       "file": "minecraft:item/enchanted_book.png",
       "ascent": 8,
       "height": 9,
@@ -2311,15 +2113,6 @@
       "height": 9,
       "chars": [
         "\ue100"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/filled_map_markings.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue101"
       ]
     },
     {
@@ -3085,15 +2878,6 @@
       "height": 9,
       "chars": [
         "\ue156"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/light.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue157"
       ]
     },
     {
@@ -4538,15 +4322,6 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:item/scute.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue1f8"
-      ]
-    },
-    {
-      "type": "bitmap",
       "file": "minecraft:item/seagrass.png",
       "ascent": 8,
       "height": 9,
@@ -4705,24 +4480,6 @@
       "height": 9,
       "chars": [
         "\ue20a"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/spawn_egg.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue20b"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:item/spawn_egg_overlay.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue20c"
       ]
     },
     {
@@ -6707,15 +6464,6 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:block/chain.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue2e9"
-      ]
-    },
-    {
-      "type": "bitmap",
       "file": "minecraft:block/chain_command_block_back.png",
       "ascent": 8,
       "height": 9,
@@ -8539,15 +8287,6 @@
       "height": 9,
       "chars": [
         "\ue3b4"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:block/grass.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue3b5"
       ]
     },
     {
@@ -11108,15 +10847,6 @@
     },
     {
       "type": "bitmap",
-      "file": "minecraft:block/purpur_pillar.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue4d2"
-      ]
-    },
-    {
-      "type": "bitmap",
       "file": "minecraft:block/purpur_pillar_top.png",
       "ascent": 8,
       "height": 9,
@@ -11158,15 +10888,6 @@
       "height": 9,
       "chars": [
         "\ue4d7"
-      ]
-    },
-    {
-      "type": "bitmap",
-      "file": "minecraft:block/quartz_pillar.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": [
-        "\ue4d8"
       ]
     },
     {
@@ -17215,6 +16936,5829 @@
       "height": 9,
       "chars": [
         "\ue778"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/acacia_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue032"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/acacia_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue038"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/acacia_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue040"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/bamboo_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0e4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/bamboo_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0e5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/bamboo_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0e6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/bed_down.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0e7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/bed_head_north.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0e8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/birch_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0e9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/birch_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0ea"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/birch_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0eb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/black_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0ec"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/black_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0ed"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/black_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0ee"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/black_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0ef"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/black_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0f0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/black_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0f1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/black_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0f2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/blue_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0f3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/blue_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0f4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/blue_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0f5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/blue_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue0f6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/blue_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue101"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/blue_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue157"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/blue_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue1f8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/brown_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue20b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/brown_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue20c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/brown_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue2e9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/brown_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue3b5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/brown_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue4d2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/brown_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue4d8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/brown_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue779"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/bush.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue77a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cactus_flower.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue77b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cherry_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue77c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cherry_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue77d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cherry_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue77e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/chiseled_cinnabar.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue77f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/chiseled_copper.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue780"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/chiseled_resin_bricks.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue781"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/chiseled_sulfur.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue782"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/chiseled_tuff.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue783"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/chiseled_tuff_bricks.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue784"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/chiseled_tuff_bricks_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue785"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/chiseled_tuff_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue786"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cinnabar.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue787"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cinnabar_bricks.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue788"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/closed_eyeblossom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue789"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_bars.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue78a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_bulb.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue78b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_bulb_lit.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue78c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_bulb_lit_powered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue78d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_bulb_powered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue78e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue78f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_door_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue790"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_door_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue791"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_grate.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue792"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_lantern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue793"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_torch.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue794"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/copper_trapdoor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue795"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue796"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue797"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_east_crafting.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue798"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_east_triggered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue799"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_north.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue79a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_north_crafting.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue79b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue79c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_south_triggered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue79d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue79e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_top_crafting.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue79f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_top_triggered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_west_crafting.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crafter_west_triggered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/creaking_heart.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/creaking_heart_awake.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/creaking_heart_dormant.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/creaking_heart_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/creaking_heart_top_awake.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/creaking_heart_top_dormant.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7a9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crimson_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7aa"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crimson_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ab"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/crimson_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ac"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cyan_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ad"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cyan_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ae"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cyan_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7af"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cyan_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cyan_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cyan_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/cyan_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dark_oak_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dark_oak_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dark_oak_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_0.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_1.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_2.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7b9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_3.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ba"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_4.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7bb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_5.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7bc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_6.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7bd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_7.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7be"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_8.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7bf"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/destroy_oit_stage_9.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_0_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_0_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_0_north.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_0_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_0_tentacles.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_0_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_0_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_1_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_1_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7c9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_1_north.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ca"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_1_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7cb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_1_tentacles.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7cc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_1_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7cd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_1_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ce"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_2_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7cf"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_2_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_2_north.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_2_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_2_tentacles.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_2_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_2_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_3_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_3_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_3_north.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_3_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7d9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_3_tentacles.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7da"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_3_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7db"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/dried_ghast_hydration_3_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7dc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_chiseled_copper.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7dd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_bars.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7de"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_bulb.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7df"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_bulb_lit.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_bulb_lit_powered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_bulb_powered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_door_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_door_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_grate.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_lantern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_copper_trapdoor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/exposed_lightning_rod.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7e9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/firefly_bush.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ea"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/firefly_bush_emissive.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7eb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/golden_dandelion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ec"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/gray_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ed"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/gray_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ee"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/gray_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ef"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/gray_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/gray_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/gray_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/gray_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/green_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/green_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/green_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/green_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/green_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/green_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7f9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/green_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7fa"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/heavy_core.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7fb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/iron_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7fc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/jungle_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7fd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/jungle_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7fe"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/jungle_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue7ff"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/leaf_litter.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue800"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_blue_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue801"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_blue_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue802"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_blue_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue803"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_blue_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue804"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_blue_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue805"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_blue_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue806"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_blue_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue807"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_gray_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue808"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_gray_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue809"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_gray_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue80a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_gray_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue80b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_gray_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue80c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_gray_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue80d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/light_gray_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue80e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/lime_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue80f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/lime_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue810"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/lime_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue811"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/lime_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue812"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/lime_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue813"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/lime_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue814"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/lime_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue815"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/magenta_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue816"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/magenta_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue817"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/magenta_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue818"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/magenta_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue819"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/magenta_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue81a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/magenta_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue81b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/magenta_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue81c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/mangrove_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue81d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/mangrove_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue81e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/mangrove_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue81f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oak_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue820"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oak_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue821"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oak_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue822"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/open_eyeblossom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue823"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/open_eyeblossom_emissive.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue824"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/orange_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue825"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/orange_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue826"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/orange_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue827"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/orange_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue828"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/orange_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue829"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/orange_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue82a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/orange_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue82b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/orange_poplar_leaves.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue82c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_chiseled_copper.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue82d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_bars.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue82e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_bulb.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue82f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_bulb_lit.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue830"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_bulb_lit_powered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue831"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_bulb_powered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue832"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue833"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_door_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue834"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_door_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue835"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_grate.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue836"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_lantern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue837"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_copper_trapdoor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue838"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/oxidized_lightning_rod.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue839"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_hanging_moss.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue83a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_hanging_moss_tip.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue83b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_moss_block.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue83c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_moss_carpet.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue83d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_moss_carpet_side_small.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue83e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_moss_carpet_side_tall.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue83f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_door_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue840"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_door_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue841"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue842"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_leaves.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue843"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_log.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue844"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_log_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue845"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_planks.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue846"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_sapling.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue847"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue848"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue849"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pale_oak_trapdoor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue84a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pink_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue84b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pink_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue84c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pink_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue84d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pink_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue84e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pink_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue84f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pink_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue850"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pink_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue851"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/polished_cinnabar.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue852"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/polished_sulfur.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue853"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/polished_tuff.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue854"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_door_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue855"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_door_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue856"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue857"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_log.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue858"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_log_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue859"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_planks.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue85a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_sapling.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue85b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue85c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue85d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/poplar_trapdoor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue85e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/potent_sulfur.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue85f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/purple_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue860"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/purple_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue861"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/purple_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue862"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/purple_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue863"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/purple_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue864"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/purple_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue865"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/purple_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue866"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/purpur_pillar_side.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue867"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/quartz_pillar_side.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue868"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/red_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue869"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/red_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue86a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/red_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue86b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/red_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue86c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/red_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue86d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/red_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue86e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/red_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue86f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/red_poplar_leaves.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue870"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/red_shrub.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue871"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/resin_block.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue872"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/resin_bricks.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue873"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/resin_clump.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue874"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/shelf_mushroom_particle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue875"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/shelf_mushroom_stage0.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue876"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/shelf_mushroom_stage1.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue877"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/short_dry_grass.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue878"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/short_grass.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue879"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/spruce_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue87a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/spruce_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue87b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/spruce_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue87c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/straw_bed.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue87d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/straw_bed_particle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue87e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/stripped_pale_oak_log.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue87f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/stripped_pale_oak_log_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue880"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/stripped_poplar_log.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue881"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/stripped_poplar_log_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue882"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue883"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_bricks.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue884"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_down_base.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue885"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_down_frustum.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue886"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_down_middle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue887"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_down_tip.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue888"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_down_tip_merge.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue889"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_up_base.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue88a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_up_frustum.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue88b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_up_middle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue88c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_up_tip.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue88d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/sulfur_spike_up_tip_merge.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue88e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/tall_dry_grass.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue88f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/test_block_accept.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue890"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/test_block_fail.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue891"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/test_block_log.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue892"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/test_block_start.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue893"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/test_instance_block.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue894"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue895"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_side_active.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue896"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_side_active_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue897"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_side_inactive.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue898"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_side_inactive_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue899"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_top_active.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue89a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_top_active_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue89b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_top_ejecting_reward.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue89c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_top_ejecting_reward_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue89d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_top_inactive.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue89e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/trial_spawner_top_inactive_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue89f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/tuff_bricks.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_bottom_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_front_ejecting.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_front_ejecting_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_front_off.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_front_off_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_front_on.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_front_on_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_side_off.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8a9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_side_off_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8aa"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_side_on.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ab"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_side_on_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ac"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ad"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_top_ejecting.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ae"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_top_ejecting_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8af"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/vault_top_ominous.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/warped_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/warped_shelf.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/warped_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_chiseled_copper.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_bars.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_bulb.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_bulb_lit.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_bulb_lit_powered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_bulb_powered.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8b9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ba"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_door_bottom.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8bb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_door_top.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8bc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_grate.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8bd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_lantern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8be"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_copper_trapdoor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8bf"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/weathered_lightning_rod.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/white_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/white_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/white_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/white_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/white_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/white_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/white_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/wildflowers.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/wildflowers_stem.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8c9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/yellow_bed_foot_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ca"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/yellow_bed_foot_south.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8cb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/yellow_bed_foot_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8cc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/yellow_bed_foot_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8cd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/yellow_bed_head_east.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ce"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/yellow_bed_head_up.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8cf"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/yellow_bed_head_west.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/yellow_poplar_leaves.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/abandoned_camp_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/allay_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/armadillo_scute.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/armadillo_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/axolotl_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/bat_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/bee_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/black_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8d9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/black_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8da"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/black_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8db"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/black_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8dc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/black_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8dd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/blaze_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8de"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/blue_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8df"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/blue_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/blue_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/blue_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/blue_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/blue_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/bogged_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/bolt_armor_trim_smithing_template.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/bordure_indented_banner_pattern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/breeze_rod.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/breeze_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8e9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/brown_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ea"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/brown_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8eb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/brown_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ec"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/brown_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ed"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/brown_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ee"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/brown_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ef"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/buried_ancient_city_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/buried_mineshaft_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/buried_treasure_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/buried_trial_chambers_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/camel_husk_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/camel_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/cat_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/cave_spider_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8f9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/chicken_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8fa"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/cod_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8fb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_boots.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8fc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8fd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_chestplate.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8fe"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_door.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue8ff"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_golem_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue900"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_helmet.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue901"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_horse_armor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue902"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_lantern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue903"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_leggings.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue904"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_nautilus_armor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue905"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_nugget.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue906"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_spear.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue907"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/copper_spear_in_hand.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue908"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/cow_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue909"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/creaking_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue90a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/creeper_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue90b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/cyan_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue90c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/cyan_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue90d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/cyan_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue90e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/cyan_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue90f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/cyan_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue910"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/desert_pyramid_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue911"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/desert_village_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue912"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/diamond_nautilus_armor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue913"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/diamond_spear.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue914"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/diamond_spear_in_hand.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue915"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/dolphin_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue916"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/donkey_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue917"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/drowned_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue918"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/elder_guardian_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue919"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/elytra_broken.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue91a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/ender_dragon_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue91b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/enderman_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue91c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/endermite_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue91d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/evoker_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue91e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/exposed_copper_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue91f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/exposed_copper_door.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue920"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/exposed_copper_lantern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue921"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/field_masoned_banner_pattern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue922"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/firefly_bush.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue923"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/flow_armor_trim_smithing_template.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue924"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/flow_banner_pattern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue925"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/flow_pottery_sherd.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue926"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/fox_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue927"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/frog_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue928"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/ghast_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue929"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/glow_squid_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue92a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/goat_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue92b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/golden_nautilus_armor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue92c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/golden_spear.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue92d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/golden_spear_in_hand.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue92e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/gray_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue92f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/gray_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue930"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/gray_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue931"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/gray_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue932"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/gray_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue933"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/green_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue934"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/green_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue935"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/green_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue936"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/green_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue937"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/green_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue938"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/guardian_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue939"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/guster_banner_pattern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue93a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/guster_pottery_sherd.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue93b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/happy_ghast_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue93c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/hoglin_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue93d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/horse_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue93e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/husk_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue93f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/iron_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue940"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/iron_golem_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue941"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/iron_nautilus_armor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue942"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/iron_spear.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue943"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/iron_spear_in_hand.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue944"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/jungle_pyramid_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue945"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/leaf_litter.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue946"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/leather_horse_armor_overlay.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue947"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_blue_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue948"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_blue_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue949"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_blue_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue94a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_blue_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue94b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_blue_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue94c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_gray_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue94d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_gray_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue94e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_gray_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue94f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_gray_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue950"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/light_gray_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue951"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/lime_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue952"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/lime_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue953"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/lime_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue954"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/lime_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue955"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/lime_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue956"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/llama_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue957"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/mace.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue958"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/magenta_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue959"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/magenta_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue95a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/magenta_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue95b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/magenta_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue95c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/magenta_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue95d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/magma_cube_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue95e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/mooshroom_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue95f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/mule_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue960"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/music_disc_bounce.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue961"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/music_disc_creator.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue962"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/music_disc_creator_music_box.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue963"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/music_disc_lava_chicken.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue964"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/music_disc_precipice.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue965"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/music_disc_tears.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue966"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/nautilus_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue967"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/netherite_horse_armor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue968"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/netherite_nautilus_armor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue969"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/netherite_spear.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue96a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/netherite_spear_in_hand.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue96b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/ocean_monument_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue96c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/ocelot_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue96d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/ominous_bottle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue96e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/ominous_trial_key.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue96f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/orange_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue970"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/orange_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue971"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/orange_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue972"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/orange_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue973"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/orange_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue974"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/oxidized_copper_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue975"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/oxidized_copper_door.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue976"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/oxidized_copper_lantern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue977"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pale_oak_boat.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue978"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pale_oak_chest_boat.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue979"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pale_oak_door.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue97a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pale_oak_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue97b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pale_oak_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue97c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/panda_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue97d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/parched_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue97e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/parrot_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue97f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/phantom_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue980"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pig_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue981"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/piglin_brute_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue982"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/piglin_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue983"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pillager_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue984"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pink_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue985"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pink_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue986"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pink_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue987"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pink_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue988"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pink_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue989"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/plains_village_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue98a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/polar_bear_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue98b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/poplar_boat.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue98c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/poplar_chest_boat.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue98d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/poplar_door.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue98e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/poplar_hanging_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue98f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/poplar_sign.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue990"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/pufferfish_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue991"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/purple_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue992"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/purple_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue993"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/purple_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue994"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/purple_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue995"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/purple_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue996"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/rabbit_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue997"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/ravager_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue998"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/red_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue999"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/red_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue99a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/red_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue99b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/red_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue99c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/red_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue99d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/resin_brick.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue99e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/resin_clump.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue99f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/salmon_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/savanna_village_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/scrape_pottery_sherd.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/sheep_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/shulker_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/silverfish_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/skeleton_horse_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/skeleton_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/slime_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/sniffer_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9a9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/snow_golem_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9aa"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/snowy_village_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9ab"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/spider_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9ac"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/squid_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9ad"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stone_spear.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9ae"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stone_spear_in_hand.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9af"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/stray_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/strider_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/sulfur_cube_bucket.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/sulfur_cube_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/sulfur_spike.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/swamp_hut_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/tadpole_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/taiga_village_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/trader_llama_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/trial_key.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9b9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/tropical_fish_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9ba"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/turtle_scute.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9bb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/turtle_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9bc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/vex_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9bd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/villager_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9be"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/vindicator_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9bf"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wandering_trader_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/warden_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/warm_ocean_ruins_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/weathered_copper_chain.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/weathered_copper_door.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/weathered_copper_lantern.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/white_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/white_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/white_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/white_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9c9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/white_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9ca"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wildflowers.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9cb"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wind_charge.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9cc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/witch_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9cd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wither_skeleton_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9ce"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wither_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9cf"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wolf_armor.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d0"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wolf_armor_overlay.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d1"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wolf_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d2"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wooden_spear.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d3"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/wooden_spear_in_hand.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d4"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/woodland_mansion_map.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d5"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/yellow_bundle.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d6"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/yellow_bundle_open_back.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d7"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/yellow_bundle_open_front.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d8"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/yellow_cushion.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9d9"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/yellow_harness.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9da"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/zoglin_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9db"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/zombie_horse_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9dc"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/zombie_nautilus_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9dd"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/zombie_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9de"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/zombie_villager_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9df"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/zombified_piglin_spawn_egg.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": [
+        "\ue9e0"
       ]
     }
   ]
