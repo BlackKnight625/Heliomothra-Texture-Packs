@@ -2,6 +2,7 @@
   "model": {
     "type": "minecraft:range_dispatch",
     "property": "minecraft:custom_model_data",
+    "index": 0,
     "fallback": {
       "type": "minecraft:model",
       "model": "minecraft:item/netherite_axe"
@@ -25,7 +26,7 @@
         "threshold": 645,
         "model": {
           "type": "minecraft:model",
-          "model": "item/netherite_axe"
+          "model": "minecraft:item/netherite_axe"
         }
       },
       {

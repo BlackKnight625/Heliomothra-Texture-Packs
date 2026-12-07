@@ -1,6 +1,6 @@
 {
-    "parent": "item/trident",
-    "textures": {
-        "layer0": "item/diamond_javelin"
-    }
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/diamond_spear"
+  }
 }

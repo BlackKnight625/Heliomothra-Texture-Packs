@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/copper_axe"
+    },
+    "entries": [
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/copper_axe"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/bronze_axe"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/prismarine_axe"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/quartz_axe"
+        }
+      }
+    ]
+  }
+}

@@ -2,18 +2,12 @@
   "model": {
     "type": "minecraft:range_dispatch",
     "property": "minecraft:custom_model_data",
+    "index": 0,
     "fallback": {
       "type": "minecraft:model",
       "model": "minecraft:item/iron_shovel"
     },
     "entries": [
-      {
-        "threshold": 634,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/quartz_shovel"
-        }
-      },
       {
         "threshold": 636,
         "model": {

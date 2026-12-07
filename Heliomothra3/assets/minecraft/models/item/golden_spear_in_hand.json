@@ -1,6 +1,6 @@
 {
-    "parent": "item/trident_in_hand",
-    "textures": {
-        "layer0": "item/golden_javelin"
-    }
+  "parent": "minecraft:item/spear_in_hand",
+  "textures": {
+    "layer0": "minecraft:item/golden_spear_in_hand"
+  }
 }

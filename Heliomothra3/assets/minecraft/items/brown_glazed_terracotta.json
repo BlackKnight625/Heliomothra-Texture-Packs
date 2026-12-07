@@ -2,9 +2,10 @@
   "model": {
     "type": "minecraft:range_dispatch",
     "property": "minecraft:custom_model_data",
+    "index": 0,
     "fallback": {
       "type": "minecraft:model",
-      "model": "minecraft:item/brown_glazed_terracotta"
+      "model": "minecraft:block/brown_glazed_terracotta"
     },
     "entries": [
       {

@@ -1,11 +1,14 @@
 {
-    "parent": "item/handheld",
-    "textures": {
-        "layer0": "item/iron_sword"
-    },
-
-"overrides": [
-    {"predicate": {"custom_model_data": 634},               "model": "item/quartz_sword"},
-    {"predicate": {"custom_model_data": 636},               "model": "item/adamantium_sword"}
-    ]
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "item/iron_sword"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 636
+      },
+      "model": "item/adamantium_sword"
+    }
+  ]
 }

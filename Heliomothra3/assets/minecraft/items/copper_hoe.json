@@ -1,0 +1,41 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/copper_hoe"
+    },
+    "entries": [
+      {
+        "threshold": 629,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/copper_hoe"
+        }
+      },
+      {
+        "threshold": 630,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/bronze_hoe"
+        }
+      },
+      {
+        "threshold": 633,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/prismarine_hoe"
+        }
+      },
+      {
+        "threshold": 634,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/quartz_hoe"
+        }
+      }
+    ]
+  }
+}

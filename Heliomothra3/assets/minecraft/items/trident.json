@@ -1,138 +1,62 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
-    "property": "minecraft:custom_model_data",
-    "fallback": {
-      "type": "minecraft:model",
-      "model": "minecraft:item/trident"
-    },
-    "entries": [
+    "type": "minecraft:select",
+    "cases": [
       {
-        "threshold": 625,
         "model": {
           "type": "minecraft:model",
-          "model": "item/wooden_spear"
-        }
-      },
-      {
-        "threshold": 626,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/stone_spear"
-        }
-      },
-      {
-        "threshold": 627,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/golden_spear"
-        }
-      },
-      {
-        "threshold": 628,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/tin_spear"
-        }
-      },
-      {
-        "threshold": 629,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/copper_spear"
-        }
-      },
-      {
-        "threshold": 630,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/bronze_spear"
-        }
-      },
-      {
-        "threshold": 632,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/iron_spear"
-        }
-      },
-      {
-        "threshold": 633,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/prismarine_spear"
-        }
-      },
-      {
-        "threshold": 634,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/quartz_spear"
-        }
-      },
-      {
-        "threshold": 635,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/mithril_spear"
-        }
-      },
-      {
-        "threshold": 636,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/adamantium_spear"
-        }
-      },
-      {
-        "threshold": 637,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/diamond_spear"
-        }
-      },
-      {
-        "threshold": 638,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/onyx_spear"
-        }
-      },
-      {
-        "threshold": 639,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/heliocolium_spear"
-        }
-      },
-      {
-        "threshold": 646,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/jade_spear"
-        }
-      },
-      {
-        "threshold": 647,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/ruby_spear"
-        }
-      },
-      {
-        "threshold": 648,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/soefium_spear"
-        }
-      },
-      {
-        "threshold": 649,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/amethyst_spear"
-        }
+          "model": "minecraft:item/trident"
+        },
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ]
       }
-    ]
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "on_false": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/trident_in_hand",
+        "model": {
+          "type": "minecraft:trident"
+        }
+      },
+      "on_true": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/trident_throwing",
+        "model": {
+          "type": "minecraft:trident"
+        }
+      },
+      "property": "minecraft:using_item",
+      "transformation": {
+        "left_rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "right_rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          -1.0,
+          -1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "property": "minecraft:display_context"
   }
 }

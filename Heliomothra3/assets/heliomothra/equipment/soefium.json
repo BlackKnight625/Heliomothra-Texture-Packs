@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "heliomothra:soefium"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "heliomothra:soefium"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "heliomothra:soefium"
+      }
+    ]
+  }
+}

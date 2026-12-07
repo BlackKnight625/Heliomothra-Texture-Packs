@@ -1,12 +1,7 @@
 {
-    "parent": "item/handheld",
-    "textures": {
-        "layer0": "item/stone_axe"
-    },
-
-"overrides": [
-    {"predicate": {"custom_model_data": 629},               "model": "item/copper_axe"},
-    {"predicate": {"custom_model_data": 630},               "model": "item/bronze_axe"},
-    {"predicate": {"custom_model_data": 633},               "model": "item/prismarine_axe"}
-    ]
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "item/stone_axe"
+  },
+  "overrides": []
 }

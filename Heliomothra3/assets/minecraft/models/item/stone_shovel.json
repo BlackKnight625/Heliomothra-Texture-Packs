@@ -1,12 +1,7 @@
 {
-    "parent": "item/handheld",
-    "textures": {
-        "layer0": "item/stone_shovel"
-    },
-
-"overrides": [
-    {"predicate": {"custom_model_data": 629},               "model": "item/copper_shovel"},
-    {"predicate": {"custom_model_data": 630},               "model": "item/bronze_shovel"},
-    {"predicate": {"custom_model_data": 633},               "model": "item/prismarine_shovel"}
-    ]
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "item/stone_shovel"
+  },
+  "overrides": []
 }

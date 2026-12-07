@@ -1,33 +1,6 @@
 {
   "model": {
-    "type": "minecraft:range_dispatch",
-    "property": "minecraft:custom_model_data",
-    "fallback": {
-      "type": "minecraft:model",
-      "model": "minecraft:item/stone_shovel"
-    },
-    "entries": [
-      {
-        "threshold": 629,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/copper_shovel"
-        }
-      },
-      {
-        "threshold": 630,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/bronze_shovel"
-        }
-      },
-      {
-        "threshold": 633,
-        "model": {
-          "type": "minecraft:model",
-          "model": "item/prismarine_shovel"
-        }
-      }
-    ]
+    "type": "minecraft:model",
+    "model": "minecraft:item/stone_shovel"
   }
 }

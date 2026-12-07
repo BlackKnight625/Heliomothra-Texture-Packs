@@ -1,11 +1,14 @@
 {
-    "parent": "item/handheld",
-    "textures": {
-        "layer0": "item/iron_axe"
-    },
-
-"overrides": [
-    {"predicate": {"custom_model_data": 634},               "model": "item/quartz_axe"},
-    {"predicate": {"custom_model_data": 636},               "model": "item/adamantium_axe"}
-    ]
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "item/iron_axe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 636
+      },
+      "model": "item/adamantium_axe"
+    }
+  ]
 }

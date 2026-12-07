@@ -1,7 +1,13 @@
 {
-   "pack": {
-      "pack_format": 84,
-      "supported_formats": [46, 99],
-      "description": "Heliomothra Resource Pack v1"
-   }
+  "pack": {
+    "description": "Heliomothra Resource Pack v1",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
 }

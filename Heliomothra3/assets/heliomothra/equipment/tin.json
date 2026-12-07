@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "heliomothra:tin"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "heliomothra:tin"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "heliomothra:tin"
+      }
+    ]
+  }
+}
