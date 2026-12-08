@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "minecraft:item/soefium_javelin"
+    "layer0": "heliomothra:item/spears/soefium"
   }
 }

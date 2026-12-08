@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/spear_in_hand",
   "textures": {
-    "layer0": "minecraft:item/prismarine_javelin"
+    "layer0": "heliomothra:item/spears/prismarine_in_hand"
   }
 }
